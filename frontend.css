@@ -1,0 +1,73 @@
+.frontend{
+    color: white;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    background-color: rgb(152, 152, 4);
+    text-align: center;
+    justify-content: center;
+}
+#frontend-intro{
+    color:rgb(152, 152, 4);
+    background-color: rgb(222, 222, 158);
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-family: sans-serif;
+}
+#frontend-skills{
+    font-family: sans-serif;
+    background-color: rgb(222, 222, 158);
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+#frontend-tools{
+    font-family: sans-serif;
+    background-color: rgb(222, 222, 158);
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.frontend-contact{
+    font-family: sans-serif;
+    background-color: rgb(222, 222, 158);
+    padding-top: 20px;
+    padding-bottom: 20px;
+
+    a:link, a:visited {
+  color: rgb(190, 31, 57); 
+}
+
+
+a:hover {
+  color: rgb(113, 15, 64); 
+}
+
+a:active{
+  color: deeppink; 
+}
+}
+.frontend-feedback{
+    font-family: sans-serif;
+    background-color: rgb(222, 222, 158);
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.three{
+  background-color: rgb(152, 152, 4);
+  color: #f1f1f1;
+  text-align: center;
+  width: 100%;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  font-size: 16px;
+  a:link, a:visited{
+  color: #f1f1f1;
+  }
+}
+#frontend-tools,.frontend-contact,#frontend-skills,#frontend-intro,.frontend-feedback{
+    font-family: sans-serif;
+    background-color: rgb(222, 222, 158);
+    margin: 20px auto;
+    max-width: 800px;
+    border: 1px solid #ccc;
+    padding:20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1)
+}

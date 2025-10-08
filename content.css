@@ -1,0 +1,87 @@
+.content{
+    color: white;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    background-color: rgb(243, 160, 7);
+    text-align: center;
+    justify-content: center;
+}
+#content-intro{
+    color:rgb(243, 160, 7);
+    background-color:rgb(232, 208, 163);
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-family: sans-serif
+}
+#content-skills{
+    font-family: sans-serif;
+    background-color: rgb(232,208,163);
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+#content-tools{
+    font-family: sans-serif;
+    background-color: rgb(232,208,163);
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+#content-contact{
+    font-family: sans-serif;
+    background-color: rgb(232,208,163);
+    padding-top: 20px;
+    padding-bottom: 20px;
+    a:link, a:visited {
+  color: rgb(190, 31, 57); 
+}
+
+
+a:hover {
+  color: rgb(113, 15, 64); 
+}
+
+a:active{
+  color: deeppink; 
+}
+}
+a:link, a:visited {
+  color: rgb(190, 31, 57); 
+}
+
+
+a:hover {
+  color: rgb(113, 15, 64); 
+}
+
+a:active{
+  color: deeppink; 
+}
+
+
+#content-feedback{
+    font-family: sans-serif;
+    background-color: rgb(232,208,163);
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.four {
+  background-color: rgb(243, 160, 7);
+  color: #f1f1f1;
+  text-align: center;
+  width: 100%;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  font-size: 16px;
+  a:link, a:visited{
+  color: #f1f1f1;
+}
+}
+#content-tools,#content-contact,#content-skills,#content-intro,#content-feedback{
+    font-family: sans-serif;
+    background-color: rgb(232, 208, 163);
+    margin: 20px auto;
+    max-width: 800px;
+    border: 1px solid #ccc;
+    padding:20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1)
+}

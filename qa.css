@@ -1,0 +1,72 @@
+.qa{
+  color:white;
+  background-color:green;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  text-align: center;
+  justify-content: center;
+}
+#qa-intro{
+    color:green;
+    background-color: rgb(125, 216, 125);
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-family: sans-serif;
+}
+#qa-skills{
+    font-family: sans-serif;
+    background-color: rgb(125, 216, 125);
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+#qa-tools{
+  font-family: sans-serif;
+    background-color: rgb(125, 216, 125);
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+#qa-contact{
+  font-family: sans-serif;
+    background-color: rgb(125, 216, 125);
+    padding-top: 20px;
+    padding-bottom: 20px;
+    a:link, a:visited {
+  color: rgb(190, 31, 57); 
+}
+
+
+a:hover {
+  color: rgb(113, 15, 64); 
+}
+
+a:active{
+  color: deeppink; 
+}
+}
+#qa-feedback{
+  font-family: sans-serif;
+    background-color: rgb(125, 216, 125);
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.five{
+  background-color: green;
+  color: #f1f1f1;
+  text-align: center;
+  width: 100%;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  font-size: 16px;
+  a:link, a:visited{
+  color: #f1f1f1;
+}
+}
+#qa-tools,#qa-contact,#qa-skills,#qa-intro,#qa-feedback{
+    font-family: sans-serif;
+    background-color: rgb(125, 216,125);
+    margin: 20px auto;
+    max-width: 800px;
+    border: 1px solid #ccc;
+    padding:20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1)
+}

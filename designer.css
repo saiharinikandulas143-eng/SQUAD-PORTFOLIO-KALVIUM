@@ -1,0 +1,75 @@
+.designer{
+  color:white;
+  background-color: purple;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  text-align: center;
+  justify-content: center;
+  font-family: sans-serif;
+}
+#designer-intro{
+    color:purple;
+    background-color: plum;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    font-family: sans-serif;
+}
+#designer-skills{
+    font-family: sans-serif;
+    background-color: plum;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+#designer-tools{
+    font-family: sans-serif;
+    background-color: plum;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+#designer-contact{
+  font-family: sans-serif;
+    background-color: plum;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+#designer-contact{
+   a:link, a:visited {
+  color: rgb(190, 31, 57); 
+}
+
+
+a:hover {
+  color: rgb(113, 15, 64); 
+}
+
+a:active{
+  color: deeppink; 
+}
+}
+#designer-feedback{
+    font-family: sans-serif;
+    background-color: plum;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.two{
+  background-color: purple;
+  color: #f1f1f1;
+  text-align: center;
+  width: 100%;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  font-size: 16px;
+  a:link, a:visited{
+  color: #f1f1f1;
+  }
+}
+#designer-tools,#designer-contact,#designer-skills,#designer-intro,#designer-feedback{
+    font-family: sans-serif;
+    background-color: plum;
+    margin: 20px auto;
+    max-width: 800px;
+    border: 1px solid #ccc;
+    padding:20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1)
+}
